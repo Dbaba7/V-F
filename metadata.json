@@ -1,0 +1,7 @@
+{
+  "name": "VoiceFlow",
+  "description": "A voice-first personal task manager that uses Gemini to transcribe, parse, and organize your life.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
